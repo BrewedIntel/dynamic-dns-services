@@ -32,6 +32,10 @@ Large community DNS pool, customizable subdomains, API support.
 **Model:** Free  
 German provider, simple updates, multiple protocols.
 
+### **COML.LC** - https://coml.lc  
+**Model:** Free  
+Free 2 YourName.coml.lc names, full DNS SRV, DDNS router update, MCP per domain token, no ads.
+
 ---
 
 ## Free & Paid (Freemium) Providers
